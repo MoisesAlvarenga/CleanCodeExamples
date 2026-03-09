@@ -1,0 +1,17 @@
+C:\DEV\CleanCodeExamples\bin\Debug\net9.0\CleanCodeExamples.exe
+C:\DEV\CleanCodeExamples\bin\Debug\net9.0\CleanCodeExamples.deps.json
+C:\DEV\CleanCodeExamples\bin\Debug\net9.0\CleanCodeExamples.runtimeconfig.json
+C:\DEV\CleanCodeExamples\bin\Debug\net9.0\CleanCodeExamples.dll
+C:\DEV\CleanCodeExamples\bin\Debug\net9.0\CleanCodeExamples.pdb
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.GeneratedMSBuildEditorConfig.editorconfig
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.AssemblyInfoInputs.cache
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.AssemblyInfo.cs
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.csproj.CoreCompileInputs.cache
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.dll
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\refint\CleanCodeExamples.dll
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.pdb
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.genruntimeconfig.cache
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\ref\CleanCodeExamples.dll
+C:\DEV\CleanCodeExamples\bin\Debug\net9.0\Spectre.Console.dll
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.csproj.AssemblyReference.cache
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCod.F8DDE2A1.Up2Date

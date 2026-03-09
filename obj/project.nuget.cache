@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0o3rXR6rALU=",
+  "success": true,
+  "projectFilePath": "C:\\DEV\\CleanCodeExamples\\CleanCodeExamples.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\moise\\.nuget\\packages\\spectre.console\\0.54.0\\spectre.console.0.54.0.nupkg.sha512"
+  ],
+  "logs": []
+}
