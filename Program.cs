@@ -12,4 +12,8 @@ ConsoleHelper.WriteTitle("Use nomes que revelem o propósito - Método sem signi
 BadCodeMethodName.ExecuteBadCode();
 Console.WriteLine("");
 CleanCodeMethodName.ExecuteGoodCode();
-
+Console.WriteLine("");
+ConsoleHelper.WriteTitle("Use nomes que revelem o propósito - Nome de função sem intenção");
+MethodWithoutIntentionNameExample.ExecuteBadCode();
+Console.WriteLine("");
+IntentionalMethodNameExample.ExecuteGoodCode();

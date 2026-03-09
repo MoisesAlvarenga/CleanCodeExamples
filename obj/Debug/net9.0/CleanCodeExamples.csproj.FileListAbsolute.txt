@@ -15,3 +15,4 @@ C:\DEV\CleanCodeExamples\obj\Debug\net9.0\ref\CleanCodeExamples.dll
 C:\DEV\CleanCodeExamples\bin\Debug\net9.0\Spectre.Console.dll
 C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.csproj.AssemblyReference.cache
 C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCod.F8DDE2A1.Up2Date
+C:\DEV\CleanCodeExamples\obj\Debug\net9.0\CleanCodeExamples.sourcelink.json
